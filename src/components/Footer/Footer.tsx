@@ -1,5 +1,3 @@
-import "./Footer.css";
-
 function Footer() {
   return (
     <div className="flex justify-center">

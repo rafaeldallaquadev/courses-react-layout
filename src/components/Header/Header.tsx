@@ -1,4 +1,3 @@
-import "./Header.css";
 import PremiumButton from "./PremiumButton";
 import Logo from "./Logo";
 
