@@ -1,12 +1,12 @@
-import Header from "./components/Header";
+import Header from "./components/Header/Header";
 import Footer from "./components/Footer";
 import "./App.css";
 
 function App() {
   return (
-    <div className="container">
+    <div className="flex flex-col h-screen bg-[#f4fbff]">
       <Header />
-      <div className="content"></div>
+      <div className="flex-1 max-w-[1000px] bg-[#000] m-auto w-full"></div>
       <Footer />
     </div>
   );

@@ -2,8 +2,10 @@ import "./Footer.css";
 
 function Footer() {
   return (
-    <div className="footer-container">
-      <p>Todos os direitos reservados © CodeLibrary</p>
+    <div className="flex justify-center">
+      <p className="text-[#00a2f7] font-bold">
+        Todos os direitos reservados © CodeLibrary
+      </p>
     </div>
   );
 }
