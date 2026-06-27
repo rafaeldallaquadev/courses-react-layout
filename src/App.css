@@ -1,0 +1,12 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  justify-content: space-between;
+  background-color: #f4fbff;
+}
+
+.content {
+  background-color: white;
+  flex: 1;
+}
