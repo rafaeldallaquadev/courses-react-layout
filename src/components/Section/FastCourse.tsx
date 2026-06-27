@@ -1,3 +1,4 @@
+import Button from "../layout/Button";
 function FastCourse() {
   return (
     <div className="bg-white p-3 w-[360px] rounded-sm border border-solid border-[#f2f2f2]">
@@ -5,15 +6,7 @@ function FastCourse() {
       <p className="text-[16px] text-[#00a2f7]">
         Cursos praticos de curta duração
       </p>
-      <button
-        className="text-[#00a2f7] 
-      border border-solid border-[#00a2f7] rounded-sm 
-      font-[sen] font-bold bg-white 
-      cursor-pointer 
-      mt-2 py-1 px-8"
-      >
-        Assistir
-      </button>
+      <Button text="Assistir" negative />
     </div>
   );
 }

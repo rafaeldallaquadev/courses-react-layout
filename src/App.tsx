@@ -9,7 +9,7 @@ function App() {
   return (
     <div className="flex flex-col h-full bg-[#f4fbff] font-[sen]">
       <Header />
-      <div className="flex flex-col flex-1 max-w-[1000px] justify-center m-auto w-full">
+      <div className="flex flex-col flex-1 max-w-250 justify-center m-auto w-full">
         <Filter />
         <Popular />
         <Section />
