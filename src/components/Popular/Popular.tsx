@@ -38,7 +38,7 @@ function Popular({ search }: { search: string }) {
       <h2 className="font-bold text-[#00a2f7] text-center">
         Os cursos mais buscados
       </h2>
-      <div className="flex flex-1 justify-between mt-7">
+      <div className="grid grid-cols-4 gap-20 mt-7 p-1">
         {filteredCourses.map((course) => (
           <PopularCard course={course} key={course.id} />
         ))}
