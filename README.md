@@ -37,10 +37,10 @@ src/
 
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/codelibrary.git
+git clone https://github.com/rafaeldallaquadev/courses-react-layout.git
 
 # Acesse a pasta do projeto
-cd codelibrary
+cd courses-react-layout
 
 # Instale as dependências
 npm install
