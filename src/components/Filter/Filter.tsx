@@ -1,10 +1,13 @@
-import { useState } from "react";
 import Input from "../layout/Input";
 import { FiSearch } from "react-icons/fi";
 
-function Filter() {
-  const [search, setSearch] = useState<string>("");
-
+function Filter({
+  search,
+  setSearch,
+}: {
+  search: string;
+  setSearch: (value: string) => void;
+}) {
   return (
     <div className="flex flex-col items-center mt-7">
       <h2 className="font-bold text-[#00a2f7] text-center">
