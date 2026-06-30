@@ -3,21 +3,25 @@ import PopularCard from "./PopularCard";
 
 const courses: Course[] = [
   {
+    id: 1,
     name: "Curso de React.js",
     img: "./react.png",
     time: 9,
   },
   {
+    id: 2,
     name: "Fundamentos de Node.js",
     img: "./node.png",
     time: 9,
   },
   {
+    id: 3,
     name: "Fundamentos de Next.js",
     img: "./Next.png",
     time: 9,
   },
   {
+    id: 4,
     name: "Curso Completo de TailwindCSS",
     img: "./TailwindCSS.png",
     time: 9,
@@ -32,7 +36,7 @@ function Popular() {
       </h2>
       <div className="flex flex-1 justify-between mt-7">
         {courses.map((course) => (
-          <PopularCard course={course} />
+          <PopularCard course={course} key={course.id} />
         ))}
       </div>
     </div>

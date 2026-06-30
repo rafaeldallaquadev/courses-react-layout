@@ -1,4 +1,12 @@
-function Input({ type, placeholder }: { type: string; placeholder: string }) {
+function Input({
+  type,
+  placeholder,
+  changeHandler,
+}: {
+  type: string;
+  placeholder: string;
+  changeHandler: (event: React.ChangeEvent<HTMLInputElement>) => void;
+}) {
   return (
     <input
       type={type}
@@ -6,6 +14,7 @@ function Input({ type, placeholder }: { type: string; placeholder: string }) {
       className="bg-white py-[0.2em] px-[0.5em] my-[1em] flex-1 
       placeholder:text-[#CECECE] placeholder:text-[14px] 
       border border-solid border-[#F2F2F2] rounded-sm"
+      onChange={changeHandler}
     />
   );
 }

@@ -1,7 +1,10 @@
+import { useState } from "react";
 import Input from "../layout/Input";
 import { FiSearch } from "react-icons/fi";
 
 function Filter() {
+  const [search, setSearch] = useState<string>("");
+
   return (
     <div className="flex flex-col items-center mt-7">
       <h2 className="font-bold text-[#00a2f7] text-center">
@@ -11,8 +14,18 @@ function Filter() {
         Conteúdo exclusivo todos os dias
       </p>
       <div className="flex items-center gap-2 w-[40%]">
-        <Input type="text" placeholder="Curso de react" />
-        <button className="bg-[#E1F4FF] text-[#00a2f7] p-[7px] rounded-sm cursor-pointer transition-all duration-500 hover:bg-[#B3E0FF]">
+        <Input
+          type="text"
+          placeholder="Curso de react"
+          changeHandler={(e) => {
+            setSearch(e.target.value);
+            console.log(search);
+          }}
+        />
+        <button
+          className="bg-[#E1F4FF] text-[#00a2f7] p-[7px] rounded-sm cursor-pointer transition-all duration-500 hover:bg-[#B3E0FF]"
+          onClick={() => console.log(`Palavra: ${search}`)}
+        >
           <FiSearch />
         </button>
       </div>
