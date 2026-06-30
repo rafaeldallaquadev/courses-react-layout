@@ -1,13 +1,14 @@
+import { useState } from "react";
 import Input from "../layout/Input";
 import { FiSearch } from "react-icons/fi";
 
-function Filter({
-  search,
-  setSearch,
-}: {
-  search: string;
-  setSearch: (value: string) => void;
-}) {
+function Filter({ setSearch }: { setSearch: (value: string) => void }) {
+  const [inputValue, setInputValue] = useState<string>("");
+
+  function handleSearch() {
+    setSearch(inputValue);
+  }
+
   return (
     <div className="flex flex-col items-center mt-7">
       <h2 className="font-bold text-[#00a2f7] text-center">
@@ -21,13 +22,12 @@ function Filter({
           type="text"
           placeholder="Curso de react"
           changeHandler={(e) => {
-            setSearch(e.target.value);
-            console.log(search);
+            setInputValue(e.target.value);
           }}
         />
         <button
           className="bg-[#E1F4FF] text-[#00a2f7] p-[7px] rounded-sm cursor-pointer transition-all duration-500 hover:bg-[#B3E0FF]"
-          onClick={() => console.log(`Palavra: ${search}`)}
+          onClick={handleSearch}
         >
           <FiSearch />
         </button>

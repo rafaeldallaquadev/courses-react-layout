@@ -13,7 +13,7 @@ function App() {
     <div className="flex flex-col h-full bg-[#f4fbff] font-[sen]">
       <Header />
       <div className="flex flex-col flex-1 max-w-250 justify-center m-auto w-full">
-        <Filter search={search} setSearch={setSearch} />
+        <Filter setSearch={setSearch} />
         <Popular search={search} />
         <Section />
       </div>
